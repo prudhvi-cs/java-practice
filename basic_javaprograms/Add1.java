@@ -11,7 +11,7 @@ public class Add1 {
         int b=sc.nextInt();
         int sum =a+b;
         System.out.println("the sum of a and b is "+ sum);
-
+    sc.close();
     }
     
 }
